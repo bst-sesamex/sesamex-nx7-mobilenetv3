@@ -1,0 +1,22 @@
+# MobileNetV3 conversion assets - upstream checkpoints (timm safetensors) and exported ONNX
+#
+# The checkpoints and ONNX files below ARE stored in Git so the repo is
+# self-contained: conversion -> compile -> board test can be reproduced from
+# this repository alone. Sizes and SHA256 are listed for verification
+# (checked by ../../tools/verify_assets.py). The ONNX can also be
+# regenerated from the checkpoints with the export script in this folder.
+#
+# file                                                        size  sha256
+# ----------------------------------------------------  ----------  ----------------------------------------------------------------
+pt/tf_mobilenetv3_large_075.in1k.safetensors            16078666  2ded9701a2d9c146c6fe92389fd6a81e32566252cf80b5ad551ab745c49acaae
+pt/tf_mobilenetv3_large_100.in1k.safetensors            22058004  71a856112871f4c6b7091d88514a4ea6712a441d68081792065081b55f0b91dc
+pt/tf_mobilenetv3_large_minimal_100.in1k.safetensors    15819812  9b5dec9be64c5fbb06e49fba4af5ebdf6a89ea91a70e46f485e3abfb0963d67d
+pt/tf_mobilenetv3_small_075.in1k.safetensors             8228186  b00c8fb44e9a5e3a392bf62e010f6a6c6e266322bfc0be8188a273a0ee5b1ae2
+pt/tf_mobilenetv3_small_100.in1k.safetensors            10241912  7567f2534992e11894549df6550a4ad251bd1d6997b2f24651fdeef87f45ca90
+pt/tf_mobilenetv3_small_minimal_100.in1k.safetensors     8245842  cd877bd7fb69a0247174d6a7f6d5b07657654d08ad397fcefb7330875bedd5ec
+onnx/tf_mobilenetv3_large_075.in1k.onnx                 16058853  91af1fbb3e4ac36adeff50ec21d77cac88f9a45d03697f558e27a806b4e90a3b
+onnx/tf_mobilenetv3_large_100.in1k.onnx                 22006266  4df620b4fb5fa6897c7f39446a8d9f0691b1daf1f18d0bf0ae3c8cbbf4715094
+onnx/tf_mobilenetv3_large_minimal_100.in1k.onnx         15741105  ffb115f766f57a5ef0109d65213fbc676443ce1ae7912921e72e96b8bb26b092
+onnx/tf_mobilenetv3_small_075.in1k.onnx                  8268597  43972b3079d7132c97aa64b3c01a185945c56c7f8184d9ac149a6265090caf62
+onnx/tf_mobilenetv3_small_100.in1k.onnx                 10267695  ed4b7b8d1b83edafce588f5bf1b2becd4bde2ccbe55bb20ca11679c28469625d
+onnx/tf_mobilenetv3_small_minimal_100.in1k.onnx          8241401  27ddcc11d624df9c9e5e8960bb1e5c4e4242ba0f92bc3ea1ee6e883b777f7f7f

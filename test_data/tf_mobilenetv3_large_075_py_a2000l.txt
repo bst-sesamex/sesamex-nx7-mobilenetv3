@@ -1,0 +1,7 @@
+-> Classification top5:
+  goldfish                       id=  1  p=0.8577
+  orange                         id=950  p=0.0187
+  pinwheel                       id=723  p=0.0102
+  knot                           id=616  p=0.0069
+  starfish                       id=327  p=0.0060
+SUCCESS

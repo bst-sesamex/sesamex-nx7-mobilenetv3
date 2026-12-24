@@ -1,0 +1,167 @@
+schema: 1
+name: sesamex-nx7-mobilenetv3
+chip: NX-7100-D032-L
+bstnnx: bst_ai_tools 2.2.0-a2000l (BSTNNX FP16)
+bsnnrt: 0.13 (board libbsnnrt v1.5.7)
+precision: f16
+input:
+  size:
+  - 224
+  - 224
+  format: RGB
+  mean: 0.485/0.456/0.406
+  scale: 1/256 then (x-mean)/std
+task:
+  description: image classification (ImageNet-1k, 1000 classes)
+  chips:
+    a2000l:
+    - variant: tf_mobilenetv3_large_075.in1k
+      fps_sampbench: 2601.25
+      files:
+        metadata.bin:
+          size: 235
+          sha256: 9f903e5ad1022b37c5f4e031856289611f622b0fe77b51886f113e053601fc4d
+        weight_0.bin:
+          size: 8552736
+          sha256: e72f87a1f82a1b365df2f0596bf731880f74a891fa59a177399cbb09822e60fd
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 111420
+          sha256: 0dc90280a9e2b6f202495846460d5392a9c953839a8e9fe2fdfc6f3f6de43c57
+        rvv_lib.bin:
+          size: 163840
+          sha256: 6a972256b30ab7a43c195a6492918153624cf2e78806bd4a684b6abc1640bef4
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999070000'
+        max_mae: '0.01436800'
+        tensors_passed: 1/1
+        result: PASS
+        source: board package vs upstream ONNX FP32 (onnxruntime), 100-image set
+    - variant: tf_mobilenetv3_large_100.in1k
+      fps_sampbench: 2485.03
+      files:
+        metadata.bin:
+          size: 235
+          sha256: 2fc4ae470c9b30b76b1b3ac02989af74287468b73f5bbdaaf6aad3da757a60cf
+        weight_0.bin:
+          size: 11533024
+          sha256: 583dc236df12d483edbfe920fdbda954fe4b9c6cb906420d1740a19e0f6790aa
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 120628
+          sha256: 37f6a0b8cff61d8fd429e6c36ad436100f77b0eda3bdfc714ed5efc1f894bc30
+        rvv_lib.bin:
+          size: 163840
+          sha256: 6a972256b30ab7a43c195a6492918153624cf2e78806bd4a684b6abc1640bef4
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999556000'
+        max_mae: '0.01343700'
+        tensors_passed: 1/1
+        result: PASS
+        source: board package vs upstream ONNX FP32 (onnxruntime), 100-image set
+    - variant: tf_mobilenetv3_large_minimal_100.in1k
+      fps_sampbench: 4200.80
+      files:
+        metadata.bin:
+          size: 240
+          sha256: 40a1ad0be0d0384311d3bf10e164bd5f1c061eb8b75121a2987373d4d6d12fb1
+        weight_0.bin:
+          size: 8055776
+          sha256: 6c7796d4701dad51a15133b087d4aab27f51623d832d69ca7ab1789bfe496229
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 60764
+          sha256: 0215d1dd1881edcff1cccd7e4bce29d1b9b14bea52458c3574b2199bf7f80240
+        rvv_lib.bin:
+          size: 163840
+          sha256: db02e867125b66570177662a31db32a8e16bfbb000dd40602c531a21c1e15e3e
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999682000'
+        max_mae: '0.01194600'
+        tensors_passed: 1/1
+        result: PASS
+        source: board package vs upstream ONNX FP32 (onnxruntime), 100-image set
+    - variant: tf_mobilenetv3_small_075.in1k
+      fps_sampbench: 3166.96
+      files:
+        metadata.bin:
+          size: 234
+          sha256: 5fe743e936d445c530e81c12ae84647a980890fb458c98507b12256f31a7a53f
+        weight_0.bin:
+          size: 4441760
+          sha256: f440f1d0955387a6c06c025631c5e5e069247fe018eff13fe46edf11327b7ebf
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 99776
+          sha256: 9ad9ae7770cca35f5c7a25d013aa0b752037e7b6df84a9fa67211d296117f0be
+        rvv_lib.bin:
+          size: 163840
+          sha256: 6a972256b30ab7a43c195a6492918153624cf2e78806bd4a684b6abc1640bef4
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999151000'
+        max_mae: '0.01890600'
+        tensors_passed: 1/1
+        result: PASS
+        source: board package vs upstream ONNX FP32 (onnxruntime), 100-image set
+    - variant: tf_mobilenetv3_small_100.in1k
+      fps_sampbench: 3124.41
+      files:
+        metadata.bin:
+          size: 235
+          sha256: dc766dbe38f137c26394b984b72fabeca4c2966415e63b967a39fa668690a1bd
+        weight_0.bin:
+          size: 5539264
+          sha256: c0fdfa52fc5b50724bfd018f87d67293906f3783fb79e85255df75d50b999aed
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 99776
+          sha256: a6894445e2686e7a1fa3768453d2a1921c689ea50a178f0872aac1667d4dd0cf
+        rvv_lib.bin:
+          size: 163840
+          sha256: 6a972256b30ab7a43c195a6492918153624cf2e78806bd4a684b6abc1640bef4
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999774000'
+        max_mae: '0.01574300'
+        tensors_passed: 1/1
+        result: PASS
+        source: board package vs upstream ONNX FP32 (onnxruntime), 100-image set
+    - variant: tf_mobilenetv3_small_minimal_100.in1k
+      fps_sampbench: 6177.42
+      files:
+        metadata.bin:
+          size: 239
+          sha256: 973dda3fbc7244027f2da0f19010df50d516e08f71b122d147a72c1d2c4f34b6
+        weight_0.bin:
+          size: 4206240
+          sha256: c593b2ec8bd69f50f4da1c2bd45edb5b58fa8f197cd423324860263314f50897
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 43752
+          sha256: ebaecdff213a4ff4de1017142553f20d6d04c6989892b36ea73901a7cd4178f9
+        rvv_lib.bin:
+          size: 163840
+          sha256: db02e867125b66570177662a31db32a8e16bfbb000dd40602c531a21c1e15e3e
+      validation:
+        images: 100 (random, dataset test split)
+        min_cosine_similarity: '0.999647000'
+        max_mae: '0.01309000'
+        tensors_passed: 1/1
+        result: PASS
+        source: board package vs upstream ONNX FP32 (onnxruntime), 100-image set
