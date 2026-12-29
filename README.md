@@ -2,7 +2,7 @@
 
 # sesamex-nx7-mobilenetv3
 
-MobileNetV3 图像分类 在 BST **NX-7100-D032-L** 上的部署包 —— 6 个 BSTNNX FP16 编译包，板端验证通过（C++ 与 Python demo）。
+MobileNetV3 图像分类 在 BST **NX-7100-D032-M** 上的部署包 —— 6 个 BSTNNX FP16 编译包，板端验证通过（C++ 与 Python demo）。
 
 - **用途**：单标签图像分类，输出 ImageNet-1k 1000 类的 top-5 概率，是最基础的视觉任务，也常作为下游任务的骨干网络。
 - **上游**：timm（tf_ 前缀变体对齐 TensorFlow 实现，Apache-2.0）
@@ -26,7 +26,7 @@ MobileNetV3 图像分类 在 BST **NX-7100-D032-L** 上的部署包 —— 6 个
 
 ## 2. 支持的模型与板端 FPS
 
-> 测试条件：NX-7100-D032-L，纯推理，batch 1。
+> 测试条件：NX-7100-D032-M，纯推理，batch 1。
 
 | 模型 | FPS |
 |---|---:|
@@ -97,11 +97,11 @@ python3 tools/verify_models.py
 
 ## 6. 板端测试
 
-> 测试环境：NX-7100-D032-L，Ubuntu 24.04 aarch64。
+> 测试环境：NX-7100-D032-M，Ubuntu 24.04 aarch64。
 
 ### 6.1 C++ demo
 
-> 新板前置条件：板端已装 libbsnnrt（v1.5.7，`/usr/lib/libbsnnrt.so` + `/usr/include/bsnn/bsnn.h`）与 OpenCV 4.x（cmake 自动探测）；均为 NX-7100-D032-L 出厂镜像自带，无需额外安装。
+> 新板前置条件：板端已装 libbsnnrt（v1.5.7，`/usr/lib/libbsnnrt.so` + `/usr/include/bsnn/bsnn.h`）与 OpenCV 4.x（cmake 自动探测）；均为 NX-7100-D032-M 出厂镜像自带，无需额外安装。
 
 ```bash
 # 上板（主机侧，板 IP/密码作参数）
@@ -137,7 +137,7 @@ bash tools/benchmark_all.sh a2000l 100
 
 ## 7. 可视化示例
 
-输入 `test_data/sample.jpg`，模型 `tf_mobilenetv3_large_075.in1k`，板端 NX-7100-D032-L 实测输出（top-1 goldfish 0.8589，C++/Python 一致；输出图右上角为 top-5 叠印）：
+输入 `test_data/sample.jpg`，模型 `tf_mobilenetv3_large_075.in1k`，板端 NX-7100-D032-M 实测输出（top-1 goldfish 0.8589，C++/Python 一致；输出图右上角为 top-5 叠印）：
 
 | | 文件 |
 |---|---|

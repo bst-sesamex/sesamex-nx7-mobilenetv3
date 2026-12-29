@@ -2,7 +2,7 @@
 
 # conversion — Model compilation
 
-> Pipeline: timm safetensors to ONNX, then BSTNNX FP16 compile via the docker toolchain, target chip **NX-7100-D032-L**.
+> Pipeline: timm safetensors to ONNX, then BSTNNX FP16 compile via the docker toolchain, target chip **NX-7100-D032-M**.
 
 ```
 .safetensors --export_onnx_mobilenetv3.py--> .onnx --compile.sh (docker bst_run)--> model/a2000l/<variant>/

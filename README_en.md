@@ -2,7 +2,7 @@
 
 # sesamex-nx7-mobilenetv3
 
-MobileNetV3 image classification for BST **NX-7100-D032-L** — 6 BSTNNX FP16 packages, verified on board (C++ & Python demo).
+MobileNetV3 image classification for BST **NX-7100-D032-M** — 6 BSTNNX FP16 packages, verified on board (C++ & Python demo).
 
 - **Purpose**: Single-label image classification, top-5 probabilities over the 1000 ImageNet-1k classes.
 - **Upstream**: timm (tf_ variants match the TensorFlow implementation, Apache-2.0)
@@ -23,7 +23,7 @@ Classes: 1000 (ImageNet-1k).
 
 ## Supported models & on-board FPS
 
-> Conditions: NX-7100-D032-L, pure inference, batch 1.
+> Conditions: NX-7100-D032-M, pure inference, batch 1.
 
 | model | FPS |
 |---|---:|
@@ -83,7 +83,7 @@ Compile flags: `bst_run -m=<onnx> -it=f16 -t=A2000L -sr -ss --no-color`.
 
 ## On-board test
 
-> Environment: NX-7100-D032-L, Ubuntu 24.04 aarch64.
+> Environment: NX-7100-D032-M, Ubuntu 24.04 aarch64.
 
 ```bash
 # C++
@@ -101,7 +101,7 @@ python3 pybsnn_demo.py -i ../../test_data/sample.jpg -m ../../model/a2000l/tf_mo
 
 ## Visual example
 
-Input `test_data/sample.jpg`, model `tf_mobilenetv3_large_075.in1k`, measured on-board NX-7100-D032-L
+Input `test_data/sample.jpg`, model `tf_mobilenetv3_large_075.in1k`, measured on-board NX-7100-D032-M
 output (top-1 goldfish 0.8589, C++/Python agree; the top-5 is overlaid in the
 top-right corner of the output images):
 

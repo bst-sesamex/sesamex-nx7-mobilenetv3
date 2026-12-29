@@ -25,7 +25,7 @@
 | `tf_mobilenetv3_small_100.in1k` | 1/1 | 0.999774000 | 0.01574300 | PASS |
 | `tf_mobilenetv3_small_minimal_100.in1k` | 1/1 | 0.999647000 | 0.01309000 | PASS |
 
-> 测试条件：NX-7100-D032-L，ImageNet 随机 100 张（seed 0）。
+> 测试条件：NX-7100-D032-M，ImageNet 随机 100 张（seed 0）。
 
 ## 使用方法
 

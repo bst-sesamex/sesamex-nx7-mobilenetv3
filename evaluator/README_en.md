@@ -27,7 +27,7 @@ board package vs upstream ONNX FP32 reference, per tensor (single `[1,1000]` out
 | `tf_mobilenetv3_small_100.in1k` | 1/1 | 0.999774000 | 0.01574300 | PASS |
 | `tf_mobilenetv3_small_minimal_100.in1k` | 1/1 | 0.999647000 | 0.01309000 | PASS |
 
-> Conditions: NX-7100-D032-L, 100 random ImageNet images (seed 0).
+> Conditions: NX-7100-D032-M, 100 random ImageNet images (seed 0).
 
 ## Usage
 

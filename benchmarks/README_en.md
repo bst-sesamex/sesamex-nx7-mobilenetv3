@@ -2,7 +2,7 @@
 
 # benchmarks — On-board FPS
 
-> MobileNetV3 image classification FPS measured on NX-7100-D032-L.
+> MobileNetV3 image classification FPS measured on NX-7100-D032-M.
 
 ## Measured FPS
 

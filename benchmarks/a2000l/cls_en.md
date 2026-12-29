@@ -5,7 +5,7 @@
 | item | value |
 |---|---|
 | task | image classification, 6 variants (see FPS table) |
-| chip | NX-7100-D032-L EVB S 32G |
+| chip | NX-7100-D032-M EVB S 32G |
 | precision | FP16 (BSTNNX `f16`) |
 | input | RGB, per-variant sizes (root README §2), batch 1 |
 | metric | FPS, pure inference, submit+wait included, pre/post-processing excluded |
